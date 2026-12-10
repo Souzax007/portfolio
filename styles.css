@@ -755,3 +755,72 @@ a{
 
 
 
+
+
+/* Grupos de tecnologias e ferramentas */
+.grupo-habilidades {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.grupo-habilidades h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+    border-bottom: 2px solid #ffae00;
+    padding-bottom: 4px;
+}
+
+.grupo-habilidades .habilidades-cards {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 120px));
+    justify-content: center;
+}
+
+.habilidade-card span {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.habilidade-card .logo-tile {
+    width: 56px;
+    height: 56px;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: #242938;
+}
+
+.habilidade-card .logo-tile img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.tech-tags.extras {
+    justify-content: center;
+    max-width: 760px;
+}
+
+.tech-tags.extras li {
+    font-size: 13px;
+    border: 1px solid #000;
+}
+
+@media (max-width: 600px) {
+    .grupo-habilidades .habilidades-cards {
+        grid-template-columns: repeat(auto-fit, minmax(110px, 110px));
+        gap: 14px;
+    }
+
+    .habilidade-card {
+        width: 110px;
+    }
+}
